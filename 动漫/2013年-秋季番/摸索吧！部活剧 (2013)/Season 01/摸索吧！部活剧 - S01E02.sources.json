@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "4e2f9d7f8697",
+  "title": "摸索吧！部活剧",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-秋季番/摸索吧！部活剧 (2013)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "摸索吧！部活剧 第2话 纯粹的爱情",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2015-12-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep81586",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 659294
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 81586,
+        "cid": 5330205,
+        "bvid": "BV1MU4y1u7t4",
+        "season_id": 1578,
+        "title": "2",
+        "long_title": "纯粹的爱情",
+        "duration_ms": 659294
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

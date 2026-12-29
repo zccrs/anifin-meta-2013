@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b1058ab2c808",
+  "title": "失忆症",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-冬季番/失忆症 (2013)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "失忆症 第12话 Ⅻ",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-01-28",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep83482",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1426000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 83482,
+        "cid": 5903232,
+        "bvid": "BV1eP4y1G79t",
+        "season_id": 638,
+        "title": "12",
+        "long_title": "Ⅻ",
+        "duration_ms": 1426000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

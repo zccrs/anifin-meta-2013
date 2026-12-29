@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "874b3861aa21",
+  "title": "核爆默示录",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-秋季番/核爆默示录 (2013)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "核爆默示录 第5话 生命",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2013-10-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep8936",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 8936,
+        "cid": 1184438,
+        "bvid": "BV1ps411o7tR",
+        "season_id": 485,
+        "title": "5",
+        "long_title": "生命",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
