@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "work_id": "ed1379b8e138",
+  "title": "我的妹妹哪有这么可爱。",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-春季番/我的妹妹哪有这么可爱。 (2013)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][我的妹妹哪有這麼可愛! 俺の妹がこんなに可愛いわけがない!][03][1920x1080][BIG5][x264_Vorbis][MP4]",
+      "magnet": "magnet:?xt=urn:btih:AKA5Z7Q7VNARNFS3IJIQ7LFZIXOKJH4F&dn=%5BAngelSub%5D%5BOre+no+Imouto+ga+Konna+ni+Kawaii+Wake+ga+Nai%5D%5B03%5D%5B1920x1080%5D%5BBIG5%5D%5Bx264_Vorbis%5D%5BMP4%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.94kan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.kmplay.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.animeun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.forumcn.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fitv.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt4.5qzone.net%3A9090%2F&tr=http%3A%2F%2Fbt3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.xdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 20 Oct 2010 16:50:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186984_AngelSub_%21_%21_03_1920x1080_BIG5_x264_Vorbis_MP4.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "天使字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Xeon X2 TDP130W - 俺の妹がこんなに可愛いわけがない - 第3話「俺の妹がこんなに可愛いわけがない」1080p - x264[8Mbps]AAC[448Kbps].mp4",
+      "magnet": "magnet:?xt=urn:btih:a94258b8cb467469f13a62e89810ca937c19bd43&dn=Xeon%20X2%20TDP130W%20-%20%E4%BF%BA%E3%81%AE%E5%A6%B9%E3%81%8C%E3%81%93%E3%82%93%E3%81%AA%E3%81%AB%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%8F%E3%81%91%E3%81%8C%E3%81%AA%E3%81%84%20-%20%E7%AC%AC3%E8%A9%B1%E3%80%8C%E4%BF%BA%E3%81%AE%E5%A6%B9%E3%81%8C%E3%81%93%E3%82%93%E3%81%AA%E3%81%AB%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%8F%E3%81%91%E3%81%8C%E3%81%AA%E3%81%84%E3%80%8D1080p%20-%20x264%5B8Mbps%5DAAC",
+      "infohash": "a94258b8cb467469f13a62e89810ca937c19bd43",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 19 Oct 2010 16:57:00 -0000",
+      "page_url": "https://nyaa.si/download/166712.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][我的妹妹哪有这么可爱][第03话][GB][720p][MKV]",
+      "magnet": "magnet:?xt=urn:btih:CZ6RE4RPYRNJZ66EPCT6VA5EKJMAYNUT&dn=%5BLKSUB%5D%5BOre+no+Imouto+ga+Konna+ni+Kawaii+Wake+ga+Nai%5D%5B03%5D%5B1280x720%5D%5BGB%5D%5Bx264_aac%5D.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8080%2Fannounce&tr=%7Chttp%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=%7Chttp%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Oct 2010 21:41:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/187499_03_GB_720p_MKV.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "轻之国度"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度字幕组][我的妹妹哪有这么可爱。][第03话][GB][720P][MP4]",
+      "magnet": "magnet:?xt=urn:btih:S4UVGQCD7RG4RBH6CVKBTRZRYWGOOVQO&dn=%5BLKSUB%5D%5BOre_no_Imouto_ga_Konna_ni_Kawaii_Wake_ga_Nai.%5D%5B03%5D%5BGB%5D%5B720p%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 21 Apr 2013 08:18:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/299330_03_GB_720P_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "轻之国度字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【极影字幕社】★4月新番 我的妹妹哪有这么可爱。_Oreimo. 第03话 720p GB MP4",
+      "magnet": "magnet:?xt=urn:btih:5UQ4GME6K3BMU2U556AUWUROLPQXRBKW&dn=%5BKTXP%5D%5BOreimo.%5D%5B03%5D%5B%5BGB%5D%5B720p%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 21 Apr 2013 05:39:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/299308_4_Oreimo_03_720p_GB_MP4.html",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "极影字幕社"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[轻之国度][我的妹妹哪有这么可爱][第03话][GB][480p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:ZAQ764UYJBUE4IZXDM5ZK3S5UKPJ3QFD&dn=%5BLKSUB%5D%5BOre_no_Imouto_ga_Konna_ni_Kawaii_Wake_ga_Nai%5D%5BGB%5D%5B03%5D%5B848x480%5D%5Bx264_AAC%5D.mp4&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftk2.greedland.net%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftk3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.sumisora.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.newdmhy.net%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce.php&tr=http%3A%2F%2Ftracker.openbittorrrent.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 19 Oct 2010 19:17:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186890_03_GB_480p_MP4.html",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "轻之国度"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【桜舞字幕组】◆[10月新番][我的妹妹哪有这么可爱][03][RV10][简体]",
+      "magnet": "magnet:?xt=urn:btih:BPY7RKILHK36QYDC76PCUQZLGF3E354A&dn=%5Bsakuramai%5D%5Bimouto%5D%5B03%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A7266%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Oct 2010 05:14:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186702_10_03_RV10.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "桜舞字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【桜舞字幕组】◆[10月新番][我的妹妹哪有这么可爱][03][RV10][简体][ED附]",
+      "magnet": "magnet:?xt=urn:btih:RL6AJBRQBBLIPKZFVOHO2F4NF2V4U6FK&dn=%5Bsakuramai%5D%5Bimouto%5D%5B04%5D.rmvb&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Oct 2010 06:34:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/187422_10_03_RV10_ED.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "桜舞字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[10月新番]中二病でも恋がしたい！Lite 第3話 Ｘ 俺の妹がこんなに可愛いわけがない。2nd Season PV",
+      "magnet": "magnet:?xt=urn:btih:7YAJARAJROAMJHYZETHVD5ZTFSECT2KB&dn=___________Lite+_3___________________2nd+Season+PV&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 11 Oct 2012 16:09:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/273614_10_Lite_3_2nd_Season_PV.html",
+      "score": 0,
+      "quality": {
+        "group": "10月新番"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Zero-Raws] 我的妹妹哪有这么可爱/俺の妹がこんなに可愛いわけがない! 第03話(MX 1280x720 x264 AAC)",
+      "magnet": "magnet:?xt=urn:btih:DUBR37NFI2TX5ILZINZC5KGA4VD6M4QW&dn=%5BZero-Raws%5D+Ore+no+Imouto+ga+Konnani+Kawaii+Wake+ga+Nai+-+03+%28MX+1280x720+x264+AAC%29.mkv&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Oct 2010 10:02:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186721_Zero-Raws_%21_03_MX_1280x720_x264_AAC.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Zero-Raws"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【天使字幕組】[AngelSub][我的妹妹哪有這麼可愛! 俺の妹がこんなに可愛いわけがない!][03][848x480][BIG5][RV10][RMVB]",
+      "magnet": "magnet:?xt=urn:btih:RI2YTIFFY45OSFT33F6ZTD6NB3GJHBNC&dn=%5BAngelSub%5D%5BOre+no+Imouto+ga+Konna+ni+Kawaii+Wake+ga+Nai%5D%5B03%5D%5B848x480%5D%5BBIG5%5D%5BRV10%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.dmhy.org%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.moeing.org%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fwww.dm123.cn%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.94kan.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.kmplay.net%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Fbt.ahcomic.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.animeun.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.forumcn.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbtfans.3322.org%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fitv.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt4.5qzone.net%3A9090%2F&tr=http%3A%2F%2Fbt3.5qzone.net%3A8080%2F&tr=http%3A%2F%2Fbt.ktkj.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.dm258.cn%3A7070%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 19 Oct 2010 18:18:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186885_AngelSub_%21_%21_03_848x480_BIG5_RV10_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "天使字幕組"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【雪酷字幕组】十月新番【我的妹妹不可能那么可爱 我的妹妹哪有这么可爱】 第03话 GB 848X480 RMVB",
+      "magnet": "magnet:?xt=urn:btih:MWQHNTFOVOXK3BGJO3WCYRM5UEQLOSZU&dn=%5BSC-OL%5D%5BOre+no+Imouto+ga+Konna+ni+Kawaii+Wake+ga+Nai%5D%5B03%5D%5BGB%5D%5BRV10%5D%5B848X480%5D&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%2Fannounce&tr=http%3A%2F%2Ftorrent-downloads.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Fbt.wiiyi.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Ftracker.torrent.to%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.popgo.net%3A7456%2Fannounce&tr=http%3A%2F%2Ftracker.dmguo.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaatorrents.info%3A3277%2Fannounce&tr=http%3A%2F%2Ftorrent-download.to%3A5869%2Fannounce.php&tr=http%3A%2F%2Ftracker9.bol.bg%2Fannounce.php&tr=http%3A%2F%2Fdenis.stalker.h3q.com%3A6969%2Fannounce.php",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Oct 2010 07:52:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/186708_03_GB_848X480_RMVB.html",
+      "score": 0,
+      "quality": {
+        "group": "雪酷字幕组"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Nimei-Raws] 俺の妹がこんなに可愛いわけがない。 第03話 「俺の友達が眼鏡を外すわけがない」 (MX 1280x720 x264 AAC Chap).mp4",
+      "magnet": "magnet:?xt=urn:btih:4e94054709f369536e2682c5418bed34985d35fe&dn=%5BNimei-Raws%5D%20%E4%BF%BA%E3%81%AE%E5%A6%B9%E3%81%8C%E3%81%93%E3%82%93%E3%81%AA%E3%81%AB%E5%8F%AF%E6%84%9B%E3%81%84%E3%82%8F%E3%81%91%E3%81%8C%E3%81%AA%E3%81%84%E3%80%82%20%E7%AC%AC03%E8%A9%B1%20%E3%80%8C%E4%BF%BA%E3%81%AE%E5%8F%8B%E9%81%94%E3%81%8C%E7%9C%BC%E9%8F%A1%E3%82%92%E5%A4%96%E3%81%99%E3%82%8F%E3%81%91%E3%81%8C%E3%81%AA%E3%81%84%E3%80%8D%20%28MX%201280x720%20x264%20AAC%20Chap",
+      "infohash": "4e94054709f369536e2682c5418bed34985d35fe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Apr 2013 17:04:00 -0000",
+      "page_url": "https://nyaa.si/download/425620.torrent",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Nimei-Raws"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

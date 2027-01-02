@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "work_id": "c0715a3ddb0f",
+  "title": "虽然是玻璃假面",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-春季番/虽然是玻璃假面 (2013)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Silent-Raws] 虽然是玻璃假面 Glass no Kamen Desu ga - 03 (BS12 1280x720 x264 AAC).mp4",
+      "magnet": "magnet:?xt=urn:btih:5I7WHSRGMUC4QDVKAP6LKLPRDNSIEQK6&dn=%5BSilent-Raws%5D+Glass+no+Kamen+Desu+ga+-+03+%28BS12+1280x720+x264+AAC%29.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fwww.h33t.com%3A3310%2Fannounce&tr=http%3A%2F%2Ftracker.ex.ua%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Apr 2013 09:46:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/299637_Silent-Raws_Glass_no_Kamen_Desu_ga_-_03_BS12_1280x720_x264_AAC_mp4.html",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Silent-Raws"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

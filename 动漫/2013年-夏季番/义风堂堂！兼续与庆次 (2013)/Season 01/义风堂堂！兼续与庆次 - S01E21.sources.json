@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "work_id": "e58f3db1119b",
+  "title": "义风堂堂！兼续与庆次",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-夏季番/义风堂堂！兼续与庆次 (2013)",
+  "season": 1,
+  "episode": 21,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【豌豆字幕组】[义风堂堂!!兼续与庆次Gifuu doudou!!Kanetsugu to keiji][21][GB简体][720p][MP4]",
+      "magnet": "magnet:?xt=urn:btih:5G5YAITJLXXJHNMDMJQYDITKYDT55JXE&dn=%5BBeanSub%5D%5Bgifuu+doudou+kanetsugu+to+keiji%5D%5B21%5D%5BGB%5D%5B720p%5D%5BMP4%5D.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbyteshower.appspot.com%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.eutorrents.com%2Fannounce.php&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounceexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Fcalu-atrack.appspot.com%2Fannounce&tr=http%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannonuce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 20 Nov 2013 14:43:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/327172_%21%21_Gifuu_doudou%21%21Kanetsugu_to_keiji_21_GB_720p_MP4.html",
+      "score": 270,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "豌豆字幕组"
+      },
+      "episode": 21
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
