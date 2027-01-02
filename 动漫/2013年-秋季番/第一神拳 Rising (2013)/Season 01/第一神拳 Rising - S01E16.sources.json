@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "fd6a549ec06f",
+  "title": "第一神拳 Rising",
+  "year": "2013",
+  "tmdb": "",
+  "path": "动漫/2013年-秋季番/第一神拳 Rising (2013)",
+  "season": 1,
+  "episode": 16,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【間人字幕組】第一神拳 Rising 第16話 (Hajime no ippo) 繁 1280x720 MP4 AAC.mp4.torrent",
+      "magnet": "magnet:?xt=urn:btih:CJQG6YHSKDM4OBS4OFDKDYEKVIRHIO2X&dn=___________+Rising+_16_+%28Hajime+no+ippo%29+_+1280x720+MP4+AAC.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 09 Feb 2014 01:31:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/337423_Rising_16_Hajime_no_ippo_1280x720_MP4_AAC_mp4_torrent.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "間人字幕組"
+      },
+      "episode": 16
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【间人字幕组】第一神拳 Rising 第16话 (Hajime no ippo) 简 1280x720 MP4 AAC",
+      "magnet": "magnet:?xt=urn:btih:Q56L4XOU2SCLLZ6GGRKD3MV6KMJYXP4H&dn=___________+Rising+_16_+%28Hajime+no+ippo%29+_+1280x720+MP4+AAC.mp4&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 09 Feb 2014 01:30:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/337421_Rising_16_Hajime_no_ippo_1280x720_MP4_AAC.html",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "间人字幕组"
+      },
+      "episode": 16
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
